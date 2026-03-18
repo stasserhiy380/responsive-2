@@ -1,1 +1,1 @@
-# responsive-2
+# week2-rd-responsive-hw-starter
